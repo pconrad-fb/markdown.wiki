@@ -1,2 +1,2 @@
 Welcome to the markdown wiki!
-Go to [other things](things other things)
+Go to [things](things other things)!
